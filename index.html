@@ -306,13 +306,13 @@ footer a{color:#c9d6ea;border-bottom:1px dotted rgba(201,214,234,.4)}
 <footer>
   <div class="wrap">
     <div>شركة المحاسبين المحدودة · الإصدار 1.20</div>
-    <div>مجاني للجميع · <a href="#" id="repo-link">الكود على GitHub</a></div>
+    <div>مجاني للجميع · <a href="https://github.com/hamedalshnawy-bot/al-sharika-simulator" id="repo-link">الكود على GitHub</a></div>
   </div>
 </footer>
 
 <script>
 // روابط التحميل بتتحط هنا بعد ما ترفع الملفات على GitHub Releases
-const DOWNLOADS = { android: "", windows: "" };
+const DOWNLOADS = { android: "https://github.com/hamedalshnawy-bot/al-sharika-simulator/releases/download/v1.20/al-sharika-simulator-android-1.20.apk", windows: "https://github.com/hamedalshnawy-bot/al-sharika-simulator/releases/download/v1.20/al-sharika-simulator-pc-1.20-standalone.zip" };
 document.querySelectorAll("[data-dl]").forEach(function (a) {
   var url = DOWNLOADS[a.getAttribute("data-dl")];
   if (url) a.setAttribute("href", url);
